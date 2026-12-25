@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/ranjanxsumit/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ranjanxsumit-8b9cff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=12141b"></a>
 </p>
 
-I'm an AI/ML and backend engineer in Hyderabad. I build enterprise software end to end, from understanding the problem to running it in production, and I like working next to the people who will use it.
+I'm an AI/ML and backend engineer. I build enterprise software end to end, from understanding the problem to running it in production, and I like working next to the people who will use it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
